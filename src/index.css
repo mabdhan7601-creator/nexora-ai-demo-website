@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-nexora-blue: #3b82f6;
+  --color-nexora-dark: #0a0a0a;
+  --color-nexora-light: #f8fafc;
+}
+
+@layer base {
+  body {
+    @apply bg-nexora-dark text-nexora-light font-sans antialiased selection:bg-nexora-blue selection:text-white;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight;
+  }
+}
+
+.glass-card {
+  @apply bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl;
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-white to-gray-400;
+}
+
+.blue-glow {
+  box-shadow: 0 0 40px -10px rgba(59, 130, 246, 0.3);
+}
